@@ -1,69 +1,15 @@
-### Hi, I'm Garvit 👋
+<p align="center"><a href="https://garvit-surana.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-morning.svg"><img src="assets/hero-evening.svg" width="100%" alt="Garvit Surana. I build things that look impossible. Class XII student in Guwahati, India. 1st place at IIT Guwahati, 3rd of 200+ teams at the Masters' Union AI Hackathon, top 5 of 1,500 at IIT Kharagpur."></picture></a></p>
 
-I build systems software and on-device AI. Class XII (ISC) at Sanskriti The Gurukul, Guwahati, India. I've been taking computers apart in software since 2020, when I got macOS running on my i3-6006U laptop with OpenCore.
+<details name="apps"><summary><picture><source media="(prefers-color-scheme: light)" srcset="assets/bar-stambha-morning.svg"><img src="assets/bar-stambha-evening.svg" width="96%" alt="Stambha: Real macOS on the PC you already have"></picture></summary><br><a href="https://github.com/garvitsurana271/stambha"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-stambha-morning.svg"><img src="assets/banner-stambha-evening.svg" width="100%" alt="Stambha. Real Apple-silicon macOS on the PC you already have. Make a USB stick, boot it, done. Open source. Come break it with me."></picture></a><br><br></details>
 
-<br>
+<details name="apps"><summary><picture><source media="(prefers-color-scheme: light)" srcset="assets/bar-burnd-morning.svg"><img src="assets/bar-burnd-evening.svg" width="96%" alt="Burnd: Where your AI coding money goes"></picture></summary><br><a href="https://github.com/garvitsurana271/burnd"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-burnd-morning.svg"><img src="assets/banner-burnd-evening.svg" width="100%" alt="Burnd. See what's burning your AI coding budget, ranked by what it costs you. 1,305 installs in its first 48 hours. Try npx getburnd."></picture></a><br><br></details>
 
-<a href="https://github.com/garvitsurana271/stambha"><img src="assets/stambha.svg" width="64" align="left" alt="Stambha"></a>
+<details name="apps"><summary><picture><source media="(prefers-color-scheme: light)" srcset="assets/bar-kropscan-morning.svg"><img src="assets/bar-kropscan-evening.svg" width="96%" alt="KropScan: Spots crop disease from a photo"></picture></summary><br><a href="https://garvit-surana.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-kropscan-morning.svg"><img src="assets/banner-kropscan-evening.svg" width="100%" alt="KropScan. Take a photo of a sick plant and find out what's wrong, even with no internet. 3rd of 200+ teams, Masters' Union AI Hackathon."></picture></a><br><br></details>
 
-**[Stambha](https://github.com/garvitsurana271/stambha)**: run the real Apple-silicon macOS on ordinary PCs, straight from a USB stick. I lead it as the continuation of Stela after its creator archived the project: a bare-metal Rust UEFI program with an AArch64-to-x86 translator, a Metal driver for NVIDIA GPUs and a model of Apple's hardware.
+<details name="apps"><summary><picture><source media="(prefers-color-scheme: light)" srcset="assets/bar-viveka-morning.svg"><img src="assets/bar-viveka-evening.svg" width="96%" alt="Viveka: Checks a forward before you share it"></picture></summary><br><a href="https://github.com/garvitsurana271/viveka"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-viveka-morning.svg"><img src="assets/banner-viveka-evening.svg" width="100%" alt="Viveka. Checks that suspicious forward before you pass it on, and shows its sources. When it isn't sure, it asks a human."></picture></a><br><br></details>
 
-- Ported Linux's `rtw89` Wi-Fi driver to Rust for the Realtek RTL8852CE, so macOS installs over Wi-Fi. Brought up on my own laptop, from firmware boot to WPA2/3 and HTTPS.
-- Apple's matrix engine (AMX) running natively on the PC's CPU: up to 375× faster per operation, bit-exact against the reference model.
-- Laptop support (battery, touchpad gestures, brightness, lid) and experimental AMD and Intel graphics. [Website](https://garvitsurana271.github.io/stambha/) · a Discord of testers
+<details name="apps"><summary><picture><source media="(prefers-color-scheme: light)" srcset="assets/bar-pravaah-morning.svg"><img src="assets/bar-pravaah-evening.svg" width="96%" alt="Pravaah: Which train goes first?"></picture></summary><br><a href="https://garvitsurana271.github.io/pravaah/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-pravaah-morning.svg"><img src="assets/banner-pravaah-evening.svg" width="100%" alt="Pravaah. Helps Indian Railways controllers decide which train goes first, and explains why. Unsafe moves aren't even possible in it."></picture></a><br><br></details>
 
-<br clear="left"><br>
+<details name="apps"><summary><picture><source media="(prefers-color-scheme: light)" srcset="assets/bar-aurasound-morning.svg"><img src="assets/bar-aurasound-evening.svg" width="96%" alt="AuraSound: Every speaker you own, as one"></picture></summary><br><a href="https://garvit-surana.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-aurasound-morning.svg"><img src="assets/banner-aurasound-evening.svg" width="100%" alt="AuraSound. Turns your laptop, TV, speakers and phones into one surround system. You even feel the bass, through your phone's vibration."></picture></a><br><br></details>
 
-<a href="https://github.com/garvitsurana271/burnd"><img src="assets/burnd.svg" width="64" align="left" alt="Burnd"></a>
-
-**[Burnd](https://github.com/garvitsurana271/burnd)**: find what's burning a hole in your AI coding budget. A local-first CLI that reads Claude Code session logs and ranks nine cost-leak patterns by dollar value.
-
-- 1,305 npm installs in its first 48 hours, listed in five community awesome-lists. `npx getburnd`
-
-<br clear="left"><br>
-
-<a href="https://github.com/garvitsurana271/viveka"><img src="assets/viveka.svg" width="64" align="left" alt="Viveka"></a>
-
-**[Viveka](https://github.com/garvitsurana271/viveka)**: check a suspicious chat forward before you spread it. Breaks a message into claims, searches trusted sources in a multi-hop loop, and returns a calibrated verdict with citations, or hands it to a human when the evidence is thin.
-
-- Benchmarked on AVeriTeC, with the caveats published, not just the flattering numbers. USAII Global AI Hackathon 2026.
-
-<br clear="left"><br>
-
-<img src="assets/kropscan.png" width="64" align="left" alt="KropScan">
-
-**KropScan**: offline-first crop disease detection for farmers with poor connectivity. Three-tier inference: ONNX on the device, Gemma in the cloud, graceful fallback between them.
-
-- 3rd of 200+ teams at the Masters' Union AI Hackathon 2026, India's largest high-school AI hackathon.
-
-<br clear="left"><br>
-
-<a href="https://github.com/garvitsurana271/pravaah"><img src="assets/pravaah.svg" width="64" align="left" alt="Pravaah"></a>
-
-**[Pravaah](https://github.com/garvitsurana271/pravaah)**: an explainable train-dispatch copilot for Indian Railways section controllers, with an interlocking layer that makes unsafe states unrepresentable.
-
-- Built for FAR AWAY 2026. [Live demo](https://garvitsurana271.github.io/pravaah/)
-
-<br clear="left"><br>
-
-<img src="assets/aurasound.svg" width="64" align="left" alt="AuraSound">
-
-**AuraSound**: turns a laptop, a TV, a Bluetooth speaker and any number of phones into one calibrated surround system.
-
-- Per-device EQ, channel routing, and tactile bass through phone vibration motors for frequencies small speakers can't reproduce.
-
-<br clear="left">
-
----
-
-**Recognition**
-- Masters' Union AI Hackathon 2026: 3rd of 200+ teams
-- IIT Kharagpur Young Innovators Program: Top 5 of 1,500 (international)
-- IIT Guwahati Research and Industrial Conclave: 1st place
-- The Big Plan 2.0, SRCC, Delhi University: Finalist
-- National Math-n-Coding 2024: Winner · LogIQids: International rank 34
-- ICSE 2025: Certificate of Excellence (CISCE)
-
-**Stack:** Rust (bare-metal, UEFI, drivers) · TypeScript · React · Node · Python · FastAPI · ONNX Runtime · Three.js · Claude API
-
-[Portfolio](https://garvit-surana.vercel.app) · [Stambha](https://garvitsurana271.github.io/stambha/) · [npm](https://www.npmjs.com/~garvitsurana271) · garvitsurana10@gmail.com
+<p align="center"><a href="https://garvit-surana.vercel.app">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.npmjs.com/~garvitsurana271">npm</a> &nbsp;·&nbsp; <a href="mailto:garvitsurana10@gmail.com">Say hi</a></p>
